@@ -1,0 +1,227 @@
+{
+  "spec_version": "1.0",
+  "project": {
+    "title": "Orrin pour-over kettle: First Light",
+    "audience": "People who make coffee slowly at home and care how objects age",
+    "single_minded_idea": "A kettle that makes the first ten minutes of the day quiet",
+    "deliverables": [
+      {
+        "name": "master 16:9",
+        "width": 1920,
+        "height": 1080,
+        "fps": 24
+      },
+      {
+        "name": "social 9:16",
+        "width": 1080,
+        "height": 1920,
+        "fps": 24
+      }
+    ]
+  },
+  "concept": {
+    "logline": "One low window of morning light finds a dark ceramic vessel before the room wakes.",
+    "adjectives": [
+      "quiet",
+      "tactile",
+      "warm"
+    ],
+    "never": [
+      "glossy tech gradients",
+      "neon or coloured rim light",
+      "handheld shake",
+      "steam rendered as smoke effects"
+    ]
+  },
+  "palette": {
+    "colours": [
+      {
+        "id": "night",
+        "name": "Night kitchen",
+        "hex": "#1B1A19",
+        "role": "background",
+        "share": 0.52
+      },
+      {
+        "id": "clay",
+        "name": "Fired clay",
+        "hex": "#5A4A40",
+        "role": "surface",
+        "share": 0.26
+      },
+      {
+        "id": "oat",
+        "name": "Oat glaze",
+        "hex": "#D9CBB5",
+        "role": "primary",
+        "share": 0.12
+      },
+      {
+        "id": "brass",
+        "name": "Brushed brass",
+        "hex": "#C9A266",
+        "role": "accent",
+        "share": 0.06,
+        "note": "Metal base colour; the only saturated note"
+      },
+      {
+        "id": "cream",
+        "name": "Title cream",
+        "hex": "#F3EBDD",
+        "role": "text",
+        "share": 0.04
+      }
+    ],
+    "pairs": [
+      {
+        "fg": "cream",
+        "bg": "night",
+        "use": "text",
+        "min": 7
+      },
+      {
+        "fg": "brass",
+        "bg": "night",
+        "use": "graphic"
+      },
+      {
+        "fg": "oat",
+        "bg": "night",
+        "use": "tonal",
+        "min": 0.4
+      },
+      {
+        "fg": "oat",
+        "bg": "clay",
+        "use": "large-text"
+      }
+    ]
+  },
+  "lighting": {
+    "key_style": "low-key",
+    "contrast_stops": 3,
+    "exposure_stops": 0,
+    "key": {
+      "azimuth_deg": -65,
+      "elevation_deg": 28,
+      "softness": "medium",
+      "cct_k": 3800,
+      "motivation": "low morning window, camera left"
+    },
+    "fill": {
+      "azimuth_deg": 20,
+      "elevation_deg": 15,
+      "softness": "soft",
+      "cct_k": 6500,
+      "motivation": "cool sky bounce off the far wall"
+    },
+    "rim": {
+      "azimuth_deg": 140,
+      "elevation_deg": 35,
+      "softness": "medium",
+      "cct_k": 4500,
+      "motivation": "second window, used only to lift the handle"
+    },
+    "environment": "Dark interior; no bright room reflections",
+    "shadow_detail": "Shadow side stays readable on the handle and spout"
+  },
+  "camera": {
+    "sensor_width_mm": 36,
+    "lenses": [
+      {
+        "id": "hero",
+        "focal_mm": 85,
+        "f_stop": 4,
+        "use": "product portraits"
+      },
+      {
+        "id": "detail",
+        "focal_mm": 105,
+        "f_stop": 5.6,
+        "use": "glaze and metal close-ups"
+      }
+    ],
+    "height": "Slightly above the lid, about 15 degrees down",
+    "composition": [
+      "subject on the right third, light entering from the left",
+      "at least 40 percent of frame left as quiet dark"
+    ],
+    "movement": [
+      "locked off or a single slow push",
+      "no orbiting"
+    ]
+  },
+  "materials": [
+    {
+      "id": "glaze",
+      "name": "Matte stoneware glaze",
+      "colour": "oat",
+      "metallic": 0,
+      "roughness": [
+        0.32,
+        0.45
+      ],
+      "ior": 1.5,
+      "coat": 0.15,
+      "surface": "faint iron speckle, visible throwing rings"
+    },
+    {
+      "id": "body",
+      "name": "Unglazed fired clay",
+      "colour": "clay",
+      "metallic": 0,
+      "roughness": [
+        0.7,
+        0.85
+      ],
+      "ior": 1.5,
+      "coat": 0,
+      "surface": "fine grit, no specular sparkle"
+    },
+    {
+      "id": "band",
+      "name": "Brushed brass",
+      "colour": "brass",
+      "metallic": 1,
+      "roughness": [
+        0.28,
+        0.38
+      ],
+      "surface": "linear brushing around the circumference"
+    }
+  ],
+  "texture": {
+    "grain": "fine, visible in the dark areas only",
+    "bloom": "none on the subject, very slight on metal glints",
+    "halation": "none",
+    "vignette": "subtle, under half a stop at the corners"
+  },
+  "motion": {
+    "character": "unhurried and weighted",
+    "easing": "long ease-out, no overshoot",
+    "typical_move_s": 4,
+    "shutter_angle_deg": 180
+  },
+  "grade": {
+    "view_transform": "AgX",
+    "intent": "warm highlights, neutral-to-cool shadows, blacks held just above zero",
+    "protect": [
+      "oat",
+      "brass"
+    ]
+  },
+  "references": [
+    {
+      "source": "examples/intermediate: window-study.png (generated)",
+      "rights": "generated by make_references.py",
+      "take": "direction and falloff of one low side source",
+      "reject": "the hard-edged shapes"
+    },
+    {
+      "source": "examples/intermediate: glaze-study.png (generated)",
+      "rights": "generated by make_references.py",
+      "take": "speckle density and warm-neutral value range",
+      "reject": "its flat frontal light"
+    }
+  ]
+}

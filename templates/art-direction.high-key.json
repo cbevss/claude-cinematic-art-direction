@@ -1,0 +1,197 @@
+{
+  "spec_version": "1.0",
+  "project": {
+    "title": "Orrin pour-over kettle: Open Window",
+    "audience": "People who make coffee slowly at home and care how objects age",
+    "single_minded_idea": "A kettle that makes the first ten minutes of the day quiet",
+    "deliverables": [
+      {
+        "name": "master 16:9",
+        "width": 1920,
+        "height": 1080,
+        "fps": 24
+      },
+      {
+        "name": "social 9:16",
+        "width": 1080,
+        "height": 1920,
+        "fps": 24
+      }
+    ]
+  },
+  "concept": {
+    "logline": "A bright, pale morning where the same vessel is the darkest, calmest thing in the room.",
+    "adjectives": [
+      "airy",
+      "clean",
+      "calm"
+    ],
+    "never": [
+      "deep black shadows",
+      "orange warmth",
+      "hard specular glints"
+    ]
+  },
+  "palette": {
+    "colours": [
+      {
+        "id": "mist",
+        "name": "Pale plaster",
+        "hex": "#D8DCDA",
+        "role": "background",
+        "share": 0.55
+      },
+      {
+        "id": "stone",
+        "name": "Washed stone",
+        "hex": "#A9ABA6",
+        "role": "surface",
+        "share": 0.24
+      },
+      {
+        "id": "slate",
+        "name": "Slate glaze",
+        "hex": "#3F4A4F",
+        "role": "primary",
+        "share": 0.14
+      },
+      {
+        "id": "steel",
+        "name": "Brushed steel",
+        "hex": "#C4C6C7",
+        "role": "accent",
+        "share": 0.04
+      },
+      {
+        "id": "ink",
+        "name": "Title ink",
+        "hex": "#20262A",
+        "role": "text",
+        "share": 0.03
+      }
+    ],
+    "pairs": [
+      {
+        "fg": "ink",
+        "bg": "mist",
+        "use": "text",
+        "min": 7
+      },
+      {
+        "fg": "slate",
+        "bg": "mist",
+        "use": "graphic"
+      },
+      {
+        "fg": "slate",
+        "bg": "stone",
+        "use": "tonal",
+        "min": 0.25
+      }
+    ]
+  },
+  "lighting": {
+    "key_style": "high-key",
+    "contrast_stops": 1,
+    "exposure_stops": 1.3,
+    "key": {
+      "azimuth_deg": -45,
+      "elevation_deg": 40,
+      "softness": "soft",
+      "cct_k": 5600,
+      "motivation": "overcast window"
+    },
+    "fill": {
+      "azimuth_deg": 30,
+      "elevation_deg": 20,
+      "softness": "soft",
+      "cct_k": 6500,
+      "motivation": "white room bounce"
+    },
+    "environment": "Pale room; broad soft reflections",
+    "shadow_detail": "Shadows stay open everywhere"
+  },
+  "camera": {
+    "sensor_width_mm": 36,
+    "lenses": [
+      {
+        "id": "hero",
+        "focal_mm": 85,
+        "f_stop": 4,
+        "use": "product portraits"
+      },
+      {
+        "id": "detail",
+        "focal_mm": 105,
+        "f_stop": 5.6,
+        "use": "glaze and metal close-ups"
+      }
+    ],
+    "height": "Slightly above the lid, about 15 degrees down",
+    "composition": [
+      "subject on the right third, light entering from the left",
+      "at least 40 percent of frame left as empty pale ground"
+    ],
+    "movement": [
+      "locked off or a single slow push",
+      "no orbiting"
+    ]
+  },
+  "materials": [
+    {
+      "id": "glaze",
+      "name": "Satin slate glaze",
+      "colour": "slate",
+      "metallic": 0,
+      "roughness": [
+        0.3,
+        0.4
+      ],
+      "ior": 1.5,
+      "coat": 0.1,
+      "surface": "very fine speckle"
+    },
+    {
+      "id": "body",
+      "name": "Pale stone",
+      "colour": "stone",
+      "metallic": 0,
+      "roughness": [
+        0.65,
+        0.8
+      ],
+      "surface": "honed, no veins"
+    },
+    {
+      "id": "band",
+      "name": "Brushed steel",
+      "colour": "steel",
+      "metallic": 1,
+      "roughness": [
+        0.3,
+        0.4
+      ],
+      "surface": "linear brushing"
+    }
+  ],
+  "texture": {
+    "grain": "very fine",
+    "bloom": "soft on the window side",
+    "halation": "none",
+    "vignette": "none"
+  },
+  "motion": {
+    "character": "unhurried and weighted",
+    "easing": "long ease-out, no overshoot",
+    "typical_move_s": 4,
+    "shutter_angle_deg": 180
+  },
+  "grade": {
+    "view_transform": "AgX",
+    "intent": "lifted neutral, slightly cool",
+    "protect": [
+      "slate"
+    ]
+  },
+  "references": []
+}
